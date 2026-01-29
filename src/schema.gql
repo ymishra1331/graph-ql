@@ -1,0 +1,32 @@
+# ------------------------------------------------------
+# THIS FILE WAS AUTOMATICALLY GENERATED (DO NOT MODIFY)
+# ------------------------------------------------------
+
+type Book {
+  author: String!
+  createdAt: String!
+  id: String!
+  title: String!
+}
+
+input CreateBookInput {
+  author: String!
+  title: String!
+}
+
+type Mutation {
+  createBook(input: CreateBookInput!): Book!
+  deleteBook(id: String!): Book!
+  updateBook(input: UpdateBookInput!): Book!
+}
+
+type Query {
+  getAllBooks: [Book!]!
+  getBook(id: String!): Book
+}
+
+input UpdateBookInput {
+  author: String
+  id: String!
+  title: String
+}
